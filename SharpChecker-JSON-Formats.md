@@ -4,7 +4,7 @@ The following subsections are JSON formats from [SharpChecker](https://github.co
 ## Table of Contents
 
 * [TypeList](#typelist)
-* [QuickTypeInfo](#typeinfo)
+* [QuickTypeInfo](#quicktypeinfo)
 * [TypeInfo](#typeinfo)
 * [GenericParameterInfo](#genericparametersinfo)
 * [AttributeFieldInfo](#attributefieldinfo)
