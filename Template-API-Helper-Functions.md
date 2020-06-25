@@ -5,7 +5,7 @@
 * [Create Anchor to Type Function](#create-anchor-to-type)
 * [Create Link to Type Function](#create-link-to-type)
 * [Create Partial Function](#create-partial)
-* [Display Sidebar Function](#generate-sidebar)
+* [Display Sidebar Function](#display-sidebar)
 * [Get ID From Function](#get-id-from)
 * [Get Parameter Type Function](#get-parameter-type)
 * [Is Generic Type  Function](#is-generic-type)
