@@ -5,7 +5,7 @@
 * [Create Anchor to Type Function](#create-anchor-to-type)
 * [Create Link to Type Function](#create-link-to-type)
 * [Create Partial Function](#create-partial)
-* [Generate Sidebar Function](#generate-sidebar)
+* [Display Sidebar Function](#generate-sidebar)
 * [Get ID From Function](#get-id-from)
 * [Get Parameter Type Function](#get-parameter-type)
 * [Is Generic Type  Function](#is-generic-type)
@@ -64,14 +64,14 @@ function createPartial(type, url, context) { ... }
 * **Parameter: `context` as (any):** The context used to pass over to the next template.
 * **Returns:** Returns the compiled template code.
 
-### Generate Sidebar
+### Display Sidebar
 
-**`generateSidebar` as (function):** Generates the html code for the sidebar tree view.
+**`displaySidebar` as (function):** Generates the html code for the sidebar tree view. This will only be available for `navigation` templates.
 
 ```javascript
-function generateSidebar(treeview, treeviewClass, nestedViewClass) { ... }
-function generateSidebar(treeview, treeviewClass) { ... }
-function generateSidebar(treeview) { ... }
+function displaySidebar(treeview, treeviewClass, nestedViewClass) { ... }
+function displaySidebar(treeview, treeviewClass) { ... }
+function displaySidebar(treeview) { ... }
 ```
 
 * **Parameter: `treeview` as (Sideview or SidebarView[]):** The sidebar tree view to traverse through and generate with.
