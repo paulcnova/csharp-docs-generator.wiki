@@ -2,9 +2,9 @@
 ## Table of Contents
 
 * [Template API](#template-api)
-* [Base (Type) Template API](#base-type-template-api)
 * [Base (Namespace) Template API](#base-namespace-template-api)
   * [NamespaceDetails](#namespacedetails)
+* [Base (Type) Template API](#base-type-template-api)
 * [Event Template API](#event-template-api)
 * [Field Template API](#field-template-api)
 * [Footer Template API](#footer-template-api)
@@ -20,36 +20,6 @@
 ## Template API
 
 Each subsection holds it's own global variables available for .ejs templates, with each subsection detailing the name of the variables along with it's type and description.
-
-## Base (Type) Template API
-
-The base template that holds the baseline HTML code, setting up the header, footer, CSS links, JS scripts, navigation, and type/namespace. Should share the [namespace template](#base-namespace-template-api) template code. `isNamespace` will be false, meaning the template should render `type` information.
-
-**Helper Functions:** The following are all the helper functions that the template can use.
-
-* **`capitalize` as ([capitalize](https://github.com/FuLagann/csharp-docs-generator/wiki/Template-API-Helper-Functions#capitalize) (function)):** Capitalizes the given string, turning hello-world to Hello World.
-* **`createAnchorToType` as ([createAnchorToType](https://github.com/FuLagann/csharp-docs-generator/wiki/Template-API-Helper-Functions#create-anchor-to-type) (function)):** Creates an anchor tag to the type (includes using the type name).
-* **`createLinkToType` as ([createLinkToType](https://github.com/FuLagann/csharp-docs-generator/wiki/Template-API-Helper-Functions#create-link-to-type) (function)):** Creates a internal or external link to the given type.
-* **`createPartial` as ([createPartial](https://github.com/FuLagann/csharp-docs-generator/wiki/Template-API-Helper-Functions#create-partial) (function)):** Creates a partial using the type and location to the template file.
-* **`getIdFrom` as ([getIdFrom](https://github.com/FuLagann/csharp-docs-generator/wiki/Template-API-Helper-Functions#get-id-from) (function)):** Gets the id from the given details.
-* **`getParameterType` as ([getParameterType](https://github.com/FuLagann/csharp-docs-generator/wiki/Template-API-Helper-Functions#get-parameter-type) (function)):** Gets the parameter type from the given name.
-* **`isGenericType` as ([isGenericType](https://github.com/FuLagann/csharp-docs-generator/wiki/Template-API-Helper-Functions#is-generic-type) (function)):** Finds if the given parameter's type is a generic type.
-
-**`isNamespace` as (boolean):** Set to false, this is so that the `type` template gets rendered.
-
-**`project` as ([ProjectDetails](https://github.com/FuLagann/csharp-docs-generator/wiki/Project-Details-JSON-Format)):** The content of the project details JSON.
-
-**`typePath` as (string):** The type path used to check the type's code and gather the xml documentation.
-
-**`uris` as (object):** An object containing links to files for further templating.
-
-* **`css` as (string[]):** The list of CSS file links to link in the HTML.
-* **`footer` as (string):** The link to the `footer` .ejs file to continue templating for the `footer`.
-* **`header` as (string):** The link to the `header` .ejs file to continue templating for the `header`.
-* **`namespace` as (string):** The link to the `namespace` .ejs file to continue templating for the `namespace`.
-* **`navigation` as (string):** The link to the `navigation` HTML file, returns `--navigation.html` (although the input for output extension will change the extention of this uri).
-* **`scripts` as (string[]):** The list of JS file links to link in the HTML.
-* **`type` as (string):** The link to the `type` .ejs file to continue templating for the `type`.
 
 ## Base (Namespace) Template API
 
@@ -91,6 +61,36 @@ This format is used to give more details for namespace's list of types and their
 
 **`typeInfo` as ([QuickTypeInfo](https://github.com/FuLagann/csharp-docs-generator/wiki/SharpChecker-JSON-Formats#quicktypeinfo)):** The type information of the `type`.
 
+
+## Base (Type) Template API
+
+The base template that holds the baseline HTML code, setting up the header, footer, CSS links, JS scripts, navigation, and type/namespace. Should share the [namespace template](#base-namespace-template-api) template code. `isNamespace` will be false, meaning the template should render `type` information.
+
+**Helper Functions:** The following are all the helper functions that the template can use.
+
+* **`capitalize` as ([capitalize](https://github.com/FuLagann/csharp-docs-generator/wiki/Template-API-Helper-Functions#capitalize) (function)):** Capitalizes the given string, turning hello-world to Hello World.
+* **`createAnchorToType` as ([createAnchorToType](https://github.com/FuLagann/csharp-docs-generator/wiki/Template-API-Helper-Functions#create-anchor-to-type) (function)):** Creates an anchor tag to the type (includes using the type name).
+* **`createLinkToType` as ([createLinkToType](https://github.com/FuLagann/csharp-docs-generator/wiki/Template-API-Helper-Functions#create-link-to-type) (function)):** Creates a internal or external link to the given type.
+* **`createPartial` as ([createPartial](https://github.com/FuLagann/csharp-docs-generator/wiki/Template-API-Helper-Functions#create-partial) (function)):** Creates a partial using the type and location to the template file.
+* **`getIdFrom` as ([getIdFrom](https://github.com/FuLagann/csharp-docs-generator/wiki/Template-API-Helper-Functions#get-id-from) (function)):** Gets the id from the given details.
+* **`getParameterType` as ([getParameterType](https://github.com/FuLagann/csharp-docs-generator/wiki/Template-API-Helper-Functions#get-parameter-type) (function)):** Gets the parameter type from the given name.
+* **`isGenericType` as ([isGenericType](https://github.com/FuLagann/csharp-docs-generator/wiki/Template-API-Helper-Functions#is-generic-type) (function)):** Finds if the given parameter's type is a generic type.
+
+**`isNamespace` as (boolean):** Set to false, this is so that the `type` template gets rendered.
+
+**`project` as ([ProjectDetails](https://github.com/FuLagann/csharp-docs-generator/wiki/Project-Details-JSON-Format)):** The content of the project details JSON.
+
+**`typePath` as (string):** The type path used to check the type's code and gather the xml documentation.
+
+**`uris` as (object):** An object containing links to files for further templating.
+
+* **`css` as (string[]):** The list of CSS file links to link in the HTML.
+* **`footer` as (string):** The link to the `footer` .ejs file to continue templating for the `footer`.
+* **`header` as (string):** The link to the `header` .ejs file to continue templating for the `header`.
+* **`namespace` as (string):** The link to the `namespace` .ejs file to continue templating for the `namespace`.
+* **`navigation` as (string):** The link to the `navigation` HTML file, returns `--navigation.html` (although the input for output extension will change the extention of this uri).
+* **`scripts` as (string[]):** The list of JS file links to link in the HTML.
+* **`type` as (string):** The link to the `type` .ejs file to continue templating for the `type`.
 ## Event Template API
 
 The partial template view that revolves around displaying information of `event` members of the `type`.
@@ -184,6 +184,8 @@ The partial template view that displays the `header` content for the `base` temp
 ## Method Template API
 
 The partial template view that revolves around displaying information of `method` members of the `type`.
+
+**NOTE:** This Template API also includes constructors.
 
 **Helper Functions:** The following are all the helper functions that the template can use.
 
